@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## 0.2.1 (2026-11-29)
+
+- Container image for Orchard hosting: a `Dockerfile` + `docker-entrypoint.sh` serving HTTP on
+  `$PORT` (default) or stdio, published by `.github/workflows/docker-publish.yml` as
+  `ghcr.io/query-farm/vgi-google-analytics:X.Y.Z` on each `vX.Y.Z` tag (`:edge` from `main`).
+- `ci/check-version.sh` asserts a release tag matches `__version__`.
+
 ## 0.2.0 (2026-11-25)
 
 - Speaks VGI protocol 3.4: require vgi-python `>=0.55.1,<0.56`; uv.lock re-locked. This release
